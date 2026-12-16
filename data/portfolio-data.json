@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-12-16",
   "portfolio": {
     "settings": {
       "locale": "en",
@@ -50,7 +50,7 @@
     },
     "profile": {
       "name": "Muhammad Shah Jalal",
-      "headline": "Full-Stack Developer & Technical Support Engineer",
+      "headline": "Technical Support Engineer — Support Engineering for AI SaaS",
       "location": {
         "city": "Dhaka",
         "country": "Bangladesh",
@@ -83,13 +83,13 @@
           }
         ]
       },
-      "summary": "Software professional with 4+ years of experience across full-stack development, technical support, and quality assurance — one continuous track record of building products and keeping them running for the people who use them. Builds scalable web applications, custom e-commerce platforms, and REST APIs (documented with Swagger) with Laravel/PHP, WordPress/WooCommerce, and React, backed by MySQL/MariaDB (master–slave replication) and PostgreSQL. At Strontium Corp (Canada, remote), that same experience runs support for three AI SaaS products end to end — Help Scout ticket ownership, defect reproduction, testing failed jobs against internal ML backend APIs, and production QA — in a 15+ member global team providing 24/7 support in English. Adds hands-on infrastructure depth: VPS and Cloudflare DNS management, TCP/IP, routing, SSL/TLS and PKI, firewall rules, proxy and custom mail server configuration, and SSO/MFA (Authentik) — plus AI-assisted development and workflow automation with Codex, Claude, and local LLMs, including evaluating and benchmarking ML models for an ML team.",
+      "summary": "Technical Support Engineer at Strontium Corp (Canada, remote) working as the technical layer between frontline support and Engineering for five AI SaaS products — Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly, with PodcastFlow in beta — in a 15+ member multi-region team providing 24/7 support in English. I reproduce customer issues end to end, investigate failed generation jobs through internal logs, monitoring, and ML backend APIs, and test variations on our internal ML Gateway — different model, text-to-speech model, prompt structure, prompt fix, parameter shift — before anything reaches developers. Issues a prompt or parameter change can fix, I resolve directly with the customer; the rest go to Engineering as validated escalations with reproduction steps, test results, customer impact, and an exact suggested solution. I also benchmark newly hosted ML models, run production QA, turn recurring issues into documentation and shipped feature research, and train junior support staff. Full-stack background: Laravel/PHP, WordPress/WooCommerce, React, MySQL/PostgreSQL, Docker, Linux, DNS/SSL, SSO/MFA (Authentik).",
       "focusAreas": [
-        "Laravel application development",
-        "WordPress and WooCommerce development",
-        "AI-assisted development and workflow automation",
+        "Support Engineering for AI SaaS: logs, APIs, ML testing, validated escalations",
+        "ML Gateway variation testing and model benchmarking",
+        "Technical support, QA and escalation writing",
         "Backend integrations and REST APIs",
-        "Technical support, QA and model evaluation",
+        "Laravel, WordPress/WooCommerce and React development",
         "Server, network and DNS management"
       ]
     },
@@ -113,12 +113,12 @@
         },
         "highlights": [
           {
-            "label": "Technical Support",
-            "description": "Own technical support for five AI SaaS products — Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly — across Help Scout, two Facebook product communities, and direct messages, in a 15+ member multi-region team providing 24/7 support in English; resolve tickets end to end, from first response and follow-up to a complete, tested answer, with Loom walkthroughs and Google Meet calls where needed. A sixth product, PodcastFlow (AI podcast creation, podcastflow.ai), is in beta testing and being added to my support scope."
+            "label": "Support Engineering",
+            "description": "Escalation layer between frontline support and Engineering for five AI SaaS products — Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly, with PodcastFlow in beta — across Help Scout, two Facebook product communities, and direct messages, in a 15+ member multi-region team providing 24/7 support in English."
           },
           {
-            "label": "Issue Resolution and Escalation",
-            "description": "For failed generation jobs, take the user's job ID, extract the expected result, prepare prompts, and call internal ML backend APIs or the web apps to produce the correct result, return it to the user, and collect feedback. Triage community and ticket feedback into feature requests, critical issues, standard issues, and frustrated users; file Jira tasks tracked over Slack, escalate to developers and ML engineers, and follow up until the fix is verified and users are informed."
+            "label": "Investigation and Validated Escalation",
+            "description": "Reproduce defects and investigate failed jobs via logs, monitoring, and internal ML APIs; separate user-input/prompt issues from true product or model defects. ML Gateway variation testing (model / TTS / prompt / parameter) before escalation; solve in-group where possible and label workarounds honestly. Internal issue list ahead of external Jira keeps developer queues validated and de-duplicated; escalations carry repro steps, test results, customer impact, root-cause hypothesis, and an exact suggested solution, then track, verify the fix, and inform users."
           },
           {
             "label": "Quality Assurance",
