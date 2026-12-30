@@ -153,6 +153,6 @@ The next phase is visual review, component refinement, browser testing, final do
 
 **Muhammad Shah Jalal**
 
-Full-Stack Software Developer
+Team Leader, Technical Support @ Strontium Corp (leading a 5-member team) | Full-Stack Software Developer
 
 [GitHub](https://github.com/shahjalal132) | [Portfolio Repository](https://github.com/shahjalal132/portfolio)
