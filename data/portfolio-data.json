@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-30",
   "portfolio": {
     "settings": {
       "locale": "en",
@@ -50,7 +50,7 @@
     },
     "profile": {
       "name": "Muhammad Shah Jalal",
-      "headline": "Technical Support Engineer — Support Engineering for AI SaaS",
+      "headline": "Team Leader, Technical Support @ Strontium Corp — leading a 5-member team | Full-Stack Developer",
       "location": {
         "city": "Dhaka",
         "country": "Bangladesh",
@@ -83,7 +83,7 @@
           }
         ]
       },
-      "summary": "Technical Support Engineer at Strontium Corp (Canada, remote) working as the technical layer between frontline support and Engineering for five AI SaaS products — Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly, with PodcastFlow in beta — in a 15+ member multi-region team providing 24/7 support in English. I reproduce customer issues end to end, investigate failed generation jobs through internal logs, monitoring, and ML backend APIs, and test variations on our internal ML Gateway — different model, text-to-speech model, prompt structure, prompt fix, parameter shift — before anything reaches developers. Issues a prompt or parameter change can fix, I resolve directly with the customer; the rest go to Engineering as validated escalations with reproduction steps, test results, customer impact, and an exact suggested solution. I also benchmark newly hosted ML models, run production QA, turn recurring issues into documentation and shipped feature research, and train junior support staff. Full-stack background: Laravel/PHP, WordPress/WooCommerce, React, MySQL/PostgreSQL, Docker, Linux, DNS/SSL, SSO/MFA (Authentik).",
+      "summary": "Team Leader, Technical Support at Strontium Corp (Canada, remote), promoted in December 2026 and leading a 5-member team including me, working as the technical layer between frontline support and Engineering for five AI SaaS products — Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly, with PodcastFlow in beta — in a 15+ member multi-region team providing 24/7 support in English. I reproduce customer issues end to end, investigate failed generation jobs through internal logs, monitoring, and ML backend APIs, and test variations on our internal ML Gateway — different model, text-to-speech model, prompt structure, prompt fix, parameter shift — before anything reaches developers. Issues a prompt or parameter change can fix, I resolve directly with the customer; the rest go to Engineering as validated escalations with reproduction steps, test results, customer impact, and an exact suggested solution. I also benchmark newly hosted ML models, run production QA, turn recurring issues into documentation and shipped feature research, and train junior support staff. Full-stack background: Laravel/PHP, WordPress/WooCommerce, React, MySQL/PostgreSQL, Docker, Linux, DNS/SSL, SSO/MFA (Authentik).",
       "focusAreas": [
         "Support Engineering for AI SaaS: logs, APIs, ML testing, validated escalations",
         "ML Gateway variation testing and model benchmarking",
@@ -99,7 +99,7 @@
         "order": 1,
         "company": "Strontium Corp",
         "companyUrl": "https://strontiumcorp.com/",
-        "role": "Technical Support Engineer",
+        "role": "Team Leader, Technical Support",
         "location": {
           "region": "Ontario",
           "country": "Canada",
@@ -114,7 +114,7 @@
         "highlights": [
           {
             "label": "Support Engineering",
-            "description": "Escalation layer between frontline support and Engineering for five AI SaaS products — Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly, with PodcastFlow in beta — across Help Scout, two Facebook product communities, and direct messages, in a 15+ member multi-region team providing 24/7 support in English."
+            "description": "Promoted December 2026 to lead a 5-member technical support team (including me); escalation layer between frontline support and Engineering for five AI SaaS products — Artistly, CloneVoice, TalkingPhotos, VideoExpress, and Videosly, with PodcastFlow in beta — across Help Scout, two Facebook product communities, and direct messages, in a 15+ member multi-region team providing 24/7 support in English."
           },
           {
             "label": "Investigation and Validated Escalation",
@@ -295,7 +295,7 @@
         "highlights": [
           {
             "label": "End-to-End Support Ownership",
-            "description": "Currently provide technical support for five production AI SaaS products — Artistly (AI image generation, artistly.ai), CloneVoice (AI voice cloning, clonevoice.ai), TalkingPhotos (AI talking-photo videos, talkingphotos.ai), VideoExpress (AI video creation, videoexpress.ai), and Videosly (AI video creation and scheduling, videosly.ai) — across Help Scout, Facebook product communities, and direct messages, in a 15+ member global team providing 24/7 support in English. A sixth product, PodcastFlow (AI podcast creation, podcastflow.ai), is in beta testing and being added to my support scope."
+            "description": "Currently lead a 5-member technical support team (including me) following promotion in December 2026, and provide technical support for five production AI SaaS products — Artistly (AI image generation, artistly.ai), CloneVoice (AI voice cloning, clonevoice.ai), TalkingPhotos (AI talking-photo videos, talkingphotos.ai), VideoExpress (AI video creation, videoexpress.ai), and Videosly (AI video creation and scheduling, videosly.ai) — across Help Scout, Facebook product communities, and direct messages, in a 15+ member global team providing 24/7 support in English. A sixth product, PodcastFlow (AI podcast creation, podcastflow.ai), is in beta testing and being added to my support scope."
           },
           {
             "label": "Engineering-Level Resolution",
